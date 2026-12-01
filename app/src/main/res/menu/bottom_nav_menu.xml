@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_rooms"
+        android:title="Find a Room"
+        android:icon="@android:drawable/ic_menu_search"/>
+    <item
+        android:id="@+id/nav_bookings"
+        android:title="My Bookings"
+        android:icon="@android:drawable/ic_menu_agenda"/>
+</menu>
